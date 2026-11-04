@@ -1,4 +1,4 @@
-const TARGET_DATE = new Date("2026-11-01T19:00:00").getTime();
+const TARGET_DATE = new Date("2026-11-15T19:00:00").getTime();
 
 function initCountdown() {
   const elDays = document.getElementById("cd-days");

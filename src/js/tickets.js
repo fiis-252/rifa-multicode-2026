@@ -86,7 +86,7 @@ function renderTable(tickets) {
             minute: "2-digit",
           })
         : "---";
-
+          // xd
       return `
       <tr>
         <td><strong class="serial-tag">#${serial}</strong></td>
